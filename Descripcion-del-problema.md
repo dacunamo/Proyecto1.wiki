@@ -22,7 +22,7 @@ MPointerGC tiene una lista enlazada donde guarda direcciones de memoria de los M
 El destructor de MPointer llama a MPointerGC para indicar que la referencia se ha destruido. Una vez que el
 conteo de referencias de un MPointer llegue a cero, el MPointerGC lo libera, evitando memory leaks.
 
-Para probar la funcionalidad de MPointer, deberá implementar QuickSort, BubbleSort e insertionSort utilizando
+Para probar la funcionalidad de MPointer, deberá implementar QuickSort, BubbleSort e InsertionSort utilizando
 listas doblemente enlazadas que utilizan MPointers internamente.
 
 ### Segunda Iteracion
