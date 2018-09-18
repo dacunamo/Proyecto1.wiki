@@ -6,9 +6,9 @@
 Isaac Ramirez     
 
 ### **Estudiantes - carne:**
-Daniel Acuna Mora - 2017
+Daniel Acuna Mora - 2017109993
 
-Luis Carlos - 2017
+Luis Carlos - 2017197955
 
 Lucia Monge Golcher- 2017147709    
 
