@@ -1,4 +1,4 @@
-![](https://i.kym-cdn.com/photos/images/newsfeed/001/275/715/010.png)![](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
+![](https://i.kym-cdn.com/photos/images/original/001/394/351/33a.jpg)![](https://i.kym-cdn.com/photos/images/newsfeed/001/275/715/010.png)![](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
 
 
 
