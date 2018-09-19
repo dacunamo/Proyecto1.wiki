@@ -1,9 +1,6 @@
 ![](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
 
-![](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
 
-
-# Tecnologico de Costa Rica
 
 ## **MPointer**
 
