@@ -1,4 +1,4 @@
-![](https://www.springfieldnewssun.com/rf/image_medium/Pub/p9/CmgSharedContent/2018/01/06/Images/GettyImages-155256950-RtD12E73KjzHTo558WCxcqN-680x383.jpeg)
+![](https://www.readersdigest.ca/wp-content/uploads/sites/14/2011/01/4-ways-cheer-up-depressed-cat.jpg)
 
 # Tecnologico de Costa Rica
 
