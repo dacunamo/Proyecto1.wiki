@@ -1,3 +1,5 @@
+![](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
+
 ![](https://www.readersdigest.ca/wp-content/uploads/sites/14/2011/01/4-ways-cheer-up-depressed-cat.jpg)
 
 # Tecnologico de Costa Rica
