@@ -1,0 +1,1 @@
+Imagenes de los diagramas de clases obtenidos:
