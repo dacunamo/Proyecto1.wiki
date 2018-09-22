@@ -1,0 +1,1 @@
+Para el caso del GC se usó una lista, para que la misma sirva de control a la hora de manipular los MPointers, consiste en tener Id's de los pointers y así poder revisar si algun dato fue eliminado o la memoria en ese caso quedó libre.
