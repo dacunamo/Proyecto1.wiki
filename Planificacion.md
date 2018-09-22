@@ -21,7 +21,7 @@ c. Descripción detallada de los algoritmos desarrollados.
 d. Problemas encontrados en forma de bugs de github: En esta sección se detalla cualquier
 problema que no se ha podido solucionar en el trabajo.
 ## Distribución para cada miembro:
-### Luisk9:
+### Luisk97:
 
 **Primera Iteración:**
 Se encargará de la estructura de los MPointers, como a su vez el manejo del GarbajeCollector.
