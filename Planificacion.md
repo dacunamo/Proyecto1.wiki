@@ -25,6 +25,7 @@ problema que no se ha podido solucionar en el trabajo.
 
 **Primera Iteración:**
 Se encargará de la estructura de los MPointers, como a su vez el manejo del GarbajeCollector.
+
 **Segunda Iteración:**
 Manejo de memoria usando las bases utilizadas en la primera iteración.
 
@@ -32,6 +33,7 @@ Manejo de memoria usando las bases utilizadas en la primera iteración.
 
 **Primera Iteración:**
 En la primera iteración implementa los algoritmos de ordenamiento necesarios para probar la funcionalidad del trabajo realizado.
+
 **Segunda Iteración:**
 Trabajará tanto en algoritmos como en la implementación de un cliente y un servidor.
 
