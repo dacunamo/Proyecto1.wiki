@@ -20,3 +20,21 @@ c. Descripción detallada de los algoritmos desarrollados.
 
 d. Problemas encontrados en forma de bugs de github: En esta sección se detalla cualquier
 problema que no se ha podido solucionar en el trabajo.
+## Distribución para cada miembro:
+###Luisk9:
+**Primera Iteración:**
+Se encargará de la estructura de los MPointers, como a su vez el manejo del GarbajeCollector.
+**Segunda Iteración:**
+Manejo de memoria usando las bases utilizadas en la primera iteración.
+###Aykull:
+**Primera Iteración:**
+En la primera iteración implementa los algoritmos de ordenamiento necesarios para probar la funcionalidad del trabajo realizado.
+**Segunda Iteración:**
+Trabajará tanto en algoritmos como en la implementación de un cliente y un servidor.
+###DantrollCR: 
+**Primera Iteración:**
+
+**Segunda Iteración:**
+Estará progresando con las funciones que deben aparecer en el servidor, el cual deberá reservar memoria y asignar datos segun el cliente lo solicite.
+
+
