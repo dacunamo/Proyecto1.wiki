@@ -9,7 +9,7 @@ Primera Iteracion
 ![](https://raw.githubusercontent.com/DantrollCR/Proyecto1/master/Imagenes/PI.png)
 
 Segunda Iteracion
-
+![](https://raw.githubusercontent.com/DantrollCR/Proyecto1/master/Imagenes/SI.png)
 
 ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se
 vea un desarrollo incremental
