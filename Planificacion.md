@@ -14,6 +14,37 @@ Segunda Iteracion
 ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se
 vea un desarrollo incremental
 
+Primer bloque, un aproximado de 5 horas
+
+* Reserva de memoria para MPointer y su valor
+* Template de MPointer
+* Operaciones del igual
+* Sobrecarga de operadores
+* Atributo *T
+
+Segundo bloque, 6 horas
+* Lista doblemente enlazada con MPointer
+* QuickSort
+* BubbleSort
+* InsertionSort
+
+Tercer bloque, 30 horas
+* Lista enlazada de MPointerGC
+* Singleton de MPointerGC
+* Guardar la instancia de MPointer en MpointerGC
+* MPointerGC genera ID para el MPointer
+* Destructor del MPointer para llamar al MPointerGC
+* Liberar memoria con MPointerGC
+
+Cuarto bloque, 
+* Servidor con reserva de memoria
+* Malloc del servidor y guardado de referencia
+* Solicitud de memoria del cliente
+* MPointer_init
+* Mapa de memoria
+* Guardar el dato del cliente en el servidor
+
+
 ➔ Descomposición de cada user story en tareas.
 
 ➔ Asignación de tareas a cada miembro del equipo
