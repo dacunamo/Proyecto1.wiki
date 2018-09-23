@@ -4,6 +4,8 @@ Se utilizará la parte de project management de GitHub para la administración d
 ➔ Lista de features e historias de usuario identificados de la especificación
 
 ➔ Distribución de historias de usuario por criticalidad
+Primera Iteracion
+![](file:///home/aykull/Pictures/Imagenes/PI.png)
 
 ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se
 vea un desarrollo incremental
