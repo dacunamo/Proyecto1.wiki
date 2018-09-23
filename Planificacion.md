@@ -5,7 +5,7 @@ Se utilizará la parte de project management de GitHub para la administración d
 
 ➔ Distribución de historias de usuario por criticalidad
 Primera Iteracion
-![](file:///home/aykull/Pictures/Imagenes/PI.png)
+![](chrome://global/skin/media/imagedoc-darknoise.png)
 
 ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se
 vea un desarrollo incremental
