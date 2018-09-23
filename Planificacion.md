@@ -22,7 +22,7 @@ Primer bloque, un aproximado de 5 horas
 * Sobrecarga de operadores
 * Atributo *T
 
-Segundo bloque, 6 horas
+Segundo bloque, 7 horas
 * Lista doblemente enlazada con MPointer
 * QuickSort
 * BubbleSort
@@ -36,7 +36,7 @@ Tercer bloque, 30 horas
 * Destructor del MPointer para llamar al MPointerGC
 * Liberar memoria con MPointerGC
 
-Cuarto bloque, 
+Cuarto bloque, 25 horas
 * Servidor con reserva de memoria
 * Malloc del servidor y guardado de referencia
 * Solicitud de memoria del cliente
@@ -44,20 +44,10 @@ Cuarto bloque,
 * Mapa de memoria
 * Guardar el dato del cliente en el servidor
 
-
-➔ Descomposición de cada user story en tareas.
+➔ Descomposición de cada user story en tareas, en el Project management.
 
 ➔ Asignación de tareas a cada miembro del equipo
 
-a. Diagrama de clases en formato JPEG o PNG
-
-b. Descripción de las estructuras de datos desarrolladas.
-
-c. Descripción detallada de los algoritmos desarrollados.
-
-d. Problemas encontrados en forma de bugs de github: En esta sección se detalla cualquier
-problema que no se ha podido solucionar en el trabajo.
-## Distribución para cada miembro:
 ### Luisk97:
 
 **Primera Iteración:**
@@ -79,5 +69,19 @@ Trabajará tanto en algoritmos como en la implementación de un cliente y un ser
 
 **Segunda Iteración:**
 Estará progresando con las funciones que deben aparecer en el servidor, el cual deberá reservar memoria y asignar datos segun el cliente lo solicite.
+
+
+a. Diagrama de clases en formato JPEG o PNG
+
+b. Descripción de las estructuras de datos desarrolladas.
+
+En su pagina correspondiente
+
+c. Descripción detallada de los algoritmos desarrollados.
+
+En su pagina correspondiente
+
+d. Problemas encontrados en forma de bugs de github: En esta sección se detalla cualquier
+problema que no se ha podido solucionar en el trabajo.
 
 
