@@ -8,6 +8,9 @@ Se utilizará la parte de project management de GitHub para la administración d
 Primera Iteracion
 ![](https://raw.githubusercontent.com/DantrollCR/Proyecto1/master/Imagenes/PI.png)
 
+Segunda Iteracion
+
+
 ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se
 vea un desarrollo incremental
 
