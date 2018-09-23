@@ -73,6 +73,8 @@ Estará progresando con las funciones que deben aparecer en el servidor, el cual
 
 a. Diagrama de clases en formato JPEG o PNG
 
+En su pagina correspondiente
+
 b. Descripción de las estructuras de datos desarrolladas.
 
 En su pagina correspondiente
