@@ -1,11 +1,12 @@
 ## Planificación y administración del proyecto
 Se utilizará la parte de project management de GitHub para la administración de proyecto. 
 
-➔ Lista de features e historias de usuario identificados de la especificación
+➔ Lista de features e historias de usuario identificados de la especificación, los cuales se pueden encontrar en el Project del GitHub
 
 ➔ Distribución de historias de usuario por criticalidad
+
 Primera Iteracion
-![](chrome://global/skin/media/imagedoc-darknoise.png)
+
 
 ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se
 vea un desarrollo incremental
