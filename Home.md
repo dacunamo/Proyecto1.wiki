@@ -7,7 +7,7 @@
 Isaac Ramirez     
 
 ### **Estudiantes - carne:**
-Daniel Acuna Mora - 2017109993
+Daniel Acuña Mora - 2017109993
 
 Luis Carlos Mora Fonseca - 2017197955
 
