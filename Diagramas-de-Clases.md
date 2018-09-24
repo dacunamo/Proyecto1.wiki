@@ -1,1 +1,1 @@
-Imagenes de los diagramas de clases obtenidos:
+Imagenes de los diagramas de clases obtenidos:![](C:\Users\luisk.PC-LUISK\Documents\tec\IV Semestre\Datos II\Proyecto#1\Diagrama.PNG)
