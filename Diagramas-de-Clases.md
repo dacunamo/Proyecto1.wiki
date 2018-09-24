@@ -4,4 +4,4 @@
 
 ## Diagrama de Clases Segunda Iteracion:
 
-![captura](https://user-images.githubusercontent.com/30986170/45938947-f5343980-bf8b-11e8-8842-16abd47d7993.PNG)
+![diagrama2](https://user-images.githubusercontent.com/30986170/45939033-a2a74d00-bf8c-11e8-84b6-0e397a2dd7eb.PNG)
